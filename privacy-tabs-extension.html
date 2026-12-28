@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Aurora Tabs Chrome Extension</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#f8fafc, #09101d);
+      --card: light-dark(#ffffff, #111b2e);
+      --text: light-dark(#0f172a, #eef4ff);
+      --muted: light-dark(#475569, #94a3b8);
+      --border: light-dark(#dbe4f0, #253657);
+      --accent: light-dark(#0284c7, #38bdf8);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+    }
+    h1 { margin-top: 0; font-size: 28px; letter-spacing: -0.02em; }
+    h2 { margin-top: 28px; font-size: 18px; color: var(--accent); }
+    p, li { color: var(--text); font-size: 15px; }
+    .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 24px; }
+    a { color: var(--accent); }
+    code {
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: light-dark(#eff6ff, #18253f);
+      font-size: 13.5px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Aurora Tabs Chrome Extension</h1>
+    <p class="meta">Effective Date: December 28, 2026 · Developer: Aurora Offline Studio · Contact: jojoqwd666@gmail.com</p>
+
+    <p>
+      <strong>Aurora Tabs — Tab Manager &amp; Session Saver</strong> is built as an offline-first,
+      privacy-respecting Chrome extension. We do not collect, track, sell, or transmit your browsing
+      activity, open tabs, saved workspaces, or personal data.
+    </p>
+
+    <h2>1. Local-Only Data Processing</h2>
+    <ul>
+      <li>All open tab titles, URLs, and favicons read via Chrome's <code>tabs</code> and <code>tabGroups</code> APIs are processed exclusively inside your local browser to display the vertical tab sidebar, detect duplicates, group tabs by domain, and save or restore workspaces.</li>
+      <li>Saved workspaces, session snapshots, language preferences, and optional Pro activation status are stored strictly on your device using <code>chrome.storage.local</code> and <code>localStorage</code>.</li>
+      <li>Aurora Tabs never injects scripts into webpages, never reads page content, and includes zero analytics, telemetry, or third-party tracking SDKs.</li>
+    </ul>
+
+    <h2>2. Optional Pro License Verification</h2>
+    <p>
+      If you voluntarily purchase a Lifetime Pro license on Gumroad and enter your license key inside
+      the extension's Pro tab, Aurora Tabs sends a single HTTPS verification request to
+      <code>https://api.gumroad.com/v2/licenses/verify</code> containing only the extension product ID
+      and the license key you typed. No open tab URLs, workspaces, or browsing data are ever included
+      in that request.
+    </p>
+
+    <h2>3. Data Sharing &amp; Third Parties</h2>
+    <p>
+      We do not sell, rent, or transfer user data to any third parties, data brokers, or advertisers.
+      All user-created workspaces and snapshots remain under your sole control and can be exported or
+      deleted at any time inside the extension or by uninstalling the extension.
+    </p>
+
+    <h2>4. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact Aurora Offline Studio at
+      <a href="mailto:jojoqwd666@gmail.com">jojoqwd666@gmail.com</a>.
+    </p>
+
+    <p><a href="./">← Back to Aurora Offline Suite</a></p>
+  </main>
+</body>
+</html>
