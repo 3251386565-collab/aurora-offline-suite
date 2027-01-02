@@ -2,6 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://3251386565-collab.github.io/aurora-offline-suite/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://3251386565-collab.github.io/aurora-offline-suite/mailvault.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://3251386565-collab.github.io/aurora-offline-suite/guide-save-gmail-pdf-without-cloudhq.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://3251386565-collab.github.io/aurora-offline-suite/guide-export-gmail-tax-audit-legal-bates.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://3251386565-collab.github.io/aurora-offline-suite/guide-combine-multiple-gmail-emails-one-pdf.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://3251386565-collab.github.io/aurora-offline-suite/mailvault-privacy.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://3251386565-collab.github.io/aurora-offline-suite/privacy-tabs-extension.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.4</priority>
   </url>
 </urlset>

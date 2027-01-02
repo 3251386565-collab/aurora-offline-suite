@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Combine Multiple Gmail Emails Into One PDF (No Subscription, 100% Local)</title>
+  <meta name="description" content="Stop printing Gmail threads one by one and stitching PDFs manually. Combine multiple checked Gmail emails into one clean, chronological PDF with a Table of Contents in Chrome or Edge." />
+  <link rel="canonical" href="https://3251386565-collab.github.io/aurora-offline-suite/guide-combine-multiple-gmail-emails-one-pdf.html" />
+  <meta property="og:title" content="Combine Multiple Gmail Emails Into One Chronological PDF Locally" />
+  <meta property="og:description" content="Select multiple emails in Gmail Inbox, Search, or Labels and merge them into a single searchable PDF with a Table of Contents—no monthly fee." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://3251386565-collab.github.io/aurora-offline-suite/guide-combine-multiple-gmail-emails-one-pdf.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can Gmail natively combine multiple selected emails into one PDF?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Gmail's built-in Print icon only appears inside an individual open email thread. To merge multiple threads natively you would have to print each thread separately and combine them with a separate PDF merger tool."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many Gmail threads can MailVault merge into one PDF at once?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "MailVault lets you tick up to 40 Gmail threads directly in your Inbox, Search results, or Label view and merge them into a single chronological, text-searchable vector PDF with an automatic Table of Contents."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg: #f8fafc; --ink: #0f172a; --muted: #475569; --blue: #1d4ed8; --edge: #0369a1; --teal: #0f766e; --border: #e2e8f0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.7; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 72px; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; color: var(--ink); text-decoration: none; }
+    .logo-mark { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, #1d4ed8, #0f766e); color: #fff; display: grid; place-items: center; font-size: 13px; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 16px; font-size: 14px; font-weight: 600; }
+    article { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 38px 34px; box-shadow: 0 10px 30px rgba(15,23,42,0.05); }
+    .eyebrow { display: inline-block; background: #ede9fe; color: #5b21b6; font-weight: 700; font-size: 12px; padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
+    h1 { font-size: 32px; line-height: 1.22; letter-spacing: -0.02em; margin-bottom: 14px; }
+    .meta { font-size: 13.5px; color: var(--muted); margin-bottom: 24px; }
+    h2 { font-size: 22px; margin: 30px 0 12px; line-height: 1.3; }
+    p { margin-bottom: 15px; color: #1e293b; font-size: 15.5px; }
+    ul, ol { margin: 0 0 18px 22px; color: #1e293b; font-size: 15.5px; }
+    li { margin-bottom: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 20px 0 24px; }
+    .card { background: #f8fafc; border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .card h3 { font-size: 15.5px; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: var(--muted); margin-bottom: 0; }
+    .cta-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin: 28px 0; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn { display: inline-block; padding: 11px 18px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 14.5px; color: #fff; }
+    .btn-chrome { background: var(--blue); }
+    .btn-edge { background: var(--edge); }
+    .btn-pro { background: var(--teal); }
+    .related { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--border); }
+    .related ul { margin-top: 10px; }
+    .related a { color: var(--blue); font-weight: 600; text-decoration: none; }
+    .related a:hover { text-decoration: underline; }
+    footer { margin-top: 36px; text-align: center; font-size: 13px; color: var(--muted); }
+    footer a { color: var(--muted); }
+    @media (max-width: 640px) { article { padding: 24px 18px; } h1 { font-size: 26px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="mailvault.html"><span class="logo-mark">MV</span> MailVault</a>
+      <nav>
+        <a href="mailvault.html">Overview</a>
+        <a href="guide-save-gmail-pdf-without-cloudhq.html">No-CloudHQ Guide</a>
+        <a href="guide-export-gmail-tax-audit-legal-bates.html">Tax &amp; Legal Guide</a>
+        <a href="mailvault-privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <article>
+      <span class="eyebrow">Batch Gmail PDF Merging</span>
+      <h1>How to Combine Multiple Gmail Emails Into One Clean PDF (Without a Monthly Subscription)</h1>
+      <p class="meta">Updated January 2, 2027 · Works in Chrome &amp; Microsoft Edge · 4 min read</p>
+
+      <p>
+        Need to hand over an entire project history, landlord-tenant exchange, insurance claim, or vendor dispute as one tidy PDF? Gmail's built-in print button only exports one conversation at a time—meaning 20 emails turns into 20 manual Save-as-PDF clicks followed by uploading private PDFs to a random online merger site.
+      </p>
+      <p>
+        With <strong>MailVault</strong>, you can check multiple conversations directly in Gmail and combine them into one clean, chronological, text-searchable PDF right inside Chrome or Microsoft Edge—with zero cloud uploads and no recurring monthly fee.
+      </p>
+
+      <h2>How to Merge Multiple Gmail Threads in 4 Steps</h2>
+      <ol>
+        <li><strong>Open Gmail</strong> in Chrome or Microsoft Edge and navigate to your Inbox, a Label, or a Search result (for example, <code>from:vendor@company.com</code>).</li>
+        <li><strong>Check the boxes</strong> on the left side of every conversation you want to include in the combined PDF (up to 40 threads per batch).</li>
+        <li><strong>Click the MailVault extension icon</strong> and choose <strong>Batch Merge Selected Emails → PDF Dossier</strong>. MailVault fetches each selected thread locally using your browser's own Gmail session.</li>
+        <li><strong>Customize &amp; Print to PDF:</strong> Inside MailVault's local Export Studio, review the auto-generated Table of Contents, toggle <em>Hide quoted reply clutter</em> so repeated replies don't bloat your page count, optionally add Bates/Exhibit numbers, and click <strong>Save / Print PDF</strong>.</li>
+      </ol>
+
+      <h2>What Makes a Merged Gmail PDF Actually Readable?</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Automatic Table of Contents</h3>
+          <p>Lists every merged conversation in order with sender, date, subject, and Exhibit ID so recipients can scan a 30-page dossier in seconds.</p>
+        </div>
+        <div class="card">
+          <h3>Zero Quoted-Reply Bloat</h3>
+          <p>Long Gmail threads repeat the entire prior conversation beneath every reply. One toggle strips duplicate <code>Re:</code> blocks cleanly.</p>
+        </div>
+        <div class="card">
+          <h3>True Vector Searchable Text</h3>
+          <p>Uses your browser's native PDF print engine so Ctrl+F search, copy-paste, and crisp printing work perfectly at any zoom level.</p>
+        </div>
+      </div>
+
+      <h2>Pricing Without Subscription Fatigue</h2>
+      <p>
+        Single-thread Gmail-to-PDF and Markdown export in MailVault is <strong>free forever</strong>. Batch multi-thread merging, Bates/Exhibit stamping, and Attachments + Bookkeeping CSV ZIP exports unlock with a <strong>$3 one-time lifetime license</strong>—no monthly renewal to remember to cancel after your project or claim finishes.
+      </p>
+
+      <div class="cta-box">
+        <h3>Combine Your Gmail Threads Locally Today</h3>
+        <p style="margin-bottom:0;color:#475569;font-size:14.5px">Official extension on Chrome Web Store and Microsoft Edge Add-ons. Runs 100% on your device.</p>
+        <div class="cta-row">
+          <a class="btn btn-chrome" href="https://chromewebstore.google.com/detail/jcjcpoljkigfphnneiockgjkhlobnmaj" target="_blank" rel="noopener noreferrer">Add to Chrome — Free</a>
+          <a class="btn btn-edge" href="https://microsoftedge.microsoft.com/addons/detail/niopbpijlhnapffghfmcebahahcbbije" target="_blank" rel="noopener noreferrer">Add to Microsoft Edge — Free</a>
+          <a class="btn btn-pro" href="https://jojoqwd.gumroad.com/l/mailvault-pro" target="_blank" rel="noopener noreferrer">Unlock Batch Pro ($3 Lifetime)</a>
+        </div>
+      </div>
+
+      <div class="related">
+        <h3>Related Guides</h3>
+        <ul>
+          <li><a href="guide-save-gmail-pdf-without-cloudhq.html">How to Save Gmail Threads to PDF Locally Without CloudHQ or OAuth</a></li>
+          <li><a href="guide-export-gmail-tax-audit-legal-bates.html">Export Gmail Receipts &amp; Emails for a Tax Audit or Legal Evidence (Bates + CSV ZIP)</a></li>
+          <li><a href="mailvault.html">MailVault Product Overview</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <footer>
+      <p>MailVault by Aurora Offline Studio · <a href="mailvault-privacy.html">Privacy Policy</a> · Support: <a href="mailto:jojoqwd666@gmail.com">jojoqwd666@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>

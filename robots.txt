@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://3251386565-collab.github.io/aurora-offline-suite/sitemap.xml
